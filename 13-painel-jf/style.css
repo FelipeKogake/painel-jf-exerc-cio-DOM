@@ -1,0 +1,41 @@
+/* ============================================================
+   DAD 2026 — Painel Colaborador J&F (Projeto Incremental)
+   style.css — Estilos específicos
+   Instituto J&F — Escola de Tecnologia
+   © 2026 Instituto J&F — Escola de Tecnologia. Todos os direitos reservados.
+   ============================================================ */
+
+/* ── Reset e Base ──────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#F1F5F9;color:#1B2A4A;min-height:100vh;padding:1.5rem;}
+
+/* ── Container #app ───────────────────────────────────── */
+#app{max-width:800px;margin:0 auto;background:white;border-radius:12px;padding:2rem;box-shadow:0 2px 16px rgba(0,0,0,.08);}
+
+/* ── Cabeçalho ────────────────────────────────────────── */
+.cabecalho{text-align:center;margin-bottom:2rem;padding-bottom:1.5rem;border-bottom:2px solid #E2E8F0;}
+.cabecalho h1{font-size:1.5rem;color:#1B2A4A;margin-bottom:.5rem;}
+.subtitulo{color:#64748B;font-size:.95rem;}
+
+/* ── Seções ────────────────────────────────────────────── */
+.secao{margin-bottom:2rem;}
+.secao h2{font-size:1.1rem;color:#0D9488;margin-bottom:.75rem;}
+.secao p{margin-bottom:.5rem;line-height:1.6;}
+
+/* ── Lista de produtos ────────────────────────────────── */
+#lista{list-style:none;padding:0;margin-bottom:1rem;}
+li.item{padding:.7rem 1rem;border-left:3px solid #0D9488;margin-bottom:.5rem;background:#F8FAFC;border-radius:0 8px 8px 0;font-size:.95rem;transition:background .15s,border-color .15s;}
+li.item:hover{background:#F0FDFA;}
+li.item.destaque{border-left-color:#B45309;background:#FFFBEB;font-weight:600;}
+li.item.destaque:hover{background:#FEF3C7;}
+
+/* ── Botão ─────────────────────────────────────────────── */
+.btn-primario{background:#0D9488;color:white;border:none;border-radius:6px;padding:.6rem 1.2rem;cursor:pointer;font-size:.95rem;font-weight:600;transition:background .2s;}
+.btn-primario:hover{background:#0A8A74;}
+
+/* ── Rodapé ────────────────────────────────────────────── */
+.rodape{max-width:800px;margin:1.5rem auto 0;text-align:center;padding-top:1rem;border-top:2px solid #E2E8F0;}
+.rodape p{color:#94A3B8;font-size:.8rem;}
+
+/* ── Responsividade ── */
+@media(max-width:600px){.item{padding:0.6rem;}h1{font-size:1.4rem;}}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  Painel Colaborador J&F — Projeto Incremental
+  Disciplina: DAD 2026 — Desenvolvimento de Aplicações Dinâmicas
+  Professor: Rodolfo Gonçalves da Silva
+  Instituição: Instituto J&F — Escola de Tecnologia
+  ============================================================
+
+  PROJETO INCREMENTAL:
+  ────────────────────
+  Este projeto cresce aula a aula. A cada nova aula, você
+  adicionará funcionalidades ao mesmo arquivo script.js.
+
+  Aula 13 → Seleção de elementos (getElementById, querySelector, querySelectorAll)
+  Aula 14 → Leitura e escrita de conteúdo (textContent, innerHTML, innerText)
+  Aula 15 → Manipulação de estilos e classes (classList, style)
+  ...e assim por diante.
+
+  REGRA FUNDAMENTAL:
+  ──────────────────
+  O <script> SEMPRE vai no final do <body>, NUNCA no <head>.
+  Motivo: o JavaScript precisa encontrar os elementos HTML.
+  Se o script rodar antes do HTML existir, querySelector retorna null.
+  ============================================================
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel Colaborador J&F</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="app">
+
+    <header class="cabecalho">
+      <h1>Painel Colaborador J&F</h1>
+      <p class="subtitulo">Grupo J&F — Produtos e Marcas</p>
+    </header>
+
+    <!--
+      SEÇÃO: CATÁLOGO DE PRODUTOS
+      id="catalogo"   → identificador único → getElementById
+      class="secao"   → classe reutilizável → querySelector/All
+    -->
+    <section id="catalogo" class="secao">
+
+      <h2>Produtos do Grupo J&F</h2>
+
+      <!--
+        LISTA DE PRODUTOS
+        id="lista" → identificador único
+        Cada <li> tem:
+          class="item"       → classe comum a todos
+          data-marca="..."   → atributo data-* → [data-marca='seara']
+      -->
+      <ul id="lista">
+        <li class="item" data-marca="seara">Frango Seara</li>
+        <li class="item" data-marca="flora">Sabão Flora</li>
+        <!--
+          class="item destaque" → DUAS classes no mesmo elemento
+          Seletor CSS: .item.destaque (sem espaço = mesmo elemento)
+        -->
+        <li class="item destaque" data-marca="vigor">Iogurte Vigor</li>
+      </ul>
+
+      <button class="btn-primario">Ver Todos</button>
+
+    </section>
+
+    <section id="sobre" class="secao">
+      <h2>Sobre o Grupo J&F</h2>
+      <p>
+        O Grupo J&F é um dos maiores conglomerados empresariais do Brasil,
+        presente nos setores de alimentos, celulose, energia e finanças.
+      </p>
+      <p>
+        Marcas como JBS, Seara, Flora, Vigor e Banco Original fazem parte
+        deste grupo que emprega milhares de colaboradores em todo o país.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>DAD 2026 &bull; Instituto J&F — Escola de Tecnologia &bull; Prof. Rodolfo G. da Silva</p>
+  </footer>
+
+  <!--
+    ════════════════════════════════════════════════════════
+    SCRIPTS — SEMPRE AO FINAL DO <body>
+    ════════════════════════════════════════════════════════
+  -->
+  <script src="script.js"></script>
+
+</body>
+</html>
